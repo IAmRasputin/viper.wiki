@@ -2,28 +2,22 @@
 
 ## Text Processing
 
-#### String manipulation
+#### String utilities `#:viper/strings`
 - cl-str
 - uiop/utilities
-#### Regular expressions
+#### Regular expressions `#:viper/regex`
 - cl-ppcre
-#### Diffs and Deltas
+#### Diffs and Deltas `#:viper/diff`
 - cl-difflib
-#### Text wrapping and filling
+#### Text wrapping and filling `#:viper/text-wrap` 
 - bobbin
-#### Unicode Database
+#### Unicode Database `#:viper/unicode`
 - cl-unicode
-#### Internet String Preparation
+#### Internet String Preparation `#:viper/
 TODO
 #### GNU readline interface
 - cl-readline
 - linedit
-
-
-## Binary Data
-
-#### Interpret bytes as packed binary data
-- Built in?
 
 ## Data Types
 
